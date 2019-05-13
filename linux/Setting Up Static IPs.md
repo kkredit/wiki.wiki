@@ -9,6 +9,12 @@ every time is annoying. This wiki page tries to store this information into one 
 
 `<note>`This page assumes the interface you are configuring is called ''eth0''. Interfaces may have
 many names. To see the interfaces on your device, run ''ifconfig''.`</note>`
+---------------------------------- -----------------------------------------------------------------
+![Info](../icons/images/info.png)\ This page assumes the interface you are configuring is called
+                                   ''eth0''. Interfaces may have many names. To see the interfaces
+                                   on your device, run ''ifconfig''.
+
+------------------------------------------------------------
 
 ----
 ## Common
