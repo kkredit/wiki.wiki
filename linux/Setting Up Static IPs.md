@@ -7,14 +7,9 @@ It is easy to forget exactly how to setup static IP addresses. It can be hard to
 like the gateway and nameservers for the your network. Searching the web for a solution each and
 every time is annoying. This wiki page tries to store this information into one convenient location.
 
-`<note>`This page assumes the interface you are configuring is called ''eth0''. Interfaces may have
-many names. To see the interfaces on your device, run ''ifconfig''.`</note>`
----------------------------------- -----------------------------------------------------------------
-![Info](../icons/images/info.png)\ This page assumes the interface you are configuring is called
-                                   ''eth0''. Interfaces may have many names. To see the interfaces
-                                   on your device, run ''ifconfig''.
-
-------------------------------------------------------------
+>[[/icons/info.png|height=30px]]  
+>This page assumes the interface you are configuring is called ''eth0''. Interfaces may have many
+names. To see the interfaces on your device, run ''ifconfig''.
 
 ----
 ## Common
