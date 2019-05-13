@@ -24,7 +24,7 @@ For an example network:
 
  | Netmask     | Network     | Broadcast       | Gateway     | DNS servers | Search domains | 
  | -------     | -------     | ---------       | -------     | ----------- | -------------- | 
- | 255.255.0.0 | 192.168.0.0 | 192.168.255.255 | 192.168.0.1 | 92.168.0.1  | yournet.local  | 
+ | 255.255.0.0 | 192.168.0.0 | 192.168.255.255 | 192.168.0.1 | 192.168.0.1 | yournet.local  | 
 
 ----
 ## Platform Specific
