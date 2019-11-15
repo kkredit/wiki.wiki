@@ -14,6 +14,15 @@ names. To see the interfaces on your device, run ''ifconfig''.
 ----
 ## Common
 
+#### Shortcut
+
+If all you need is to temporarily set the address of an interface, you can use `ifconfig` directly.
+
+```sh
+ifconfig eth0 192.168.1.1 netmask 255.255.255.0 up
+ifconfig eth0 192.168.1.1 netmask 255.255.255.0 mtu 1400 up
+```
+
 #### Basic Steps
 
  *  If using VirtualBox bridging, it can be helpful to ''sudo apt install bridge-utils''
